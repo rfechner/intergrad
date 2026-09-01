@@ -1,4 +1,4 @@
-# Intermediate gradients of functions
+# Intermediate gradients of computations in JAX
 
 Large computation is laid out as a directed graph of primitive computations. `jax.grad` gives us the derivative w.r.t. the first argument of the function. However, what if we would like intermediate computational results, perhaps post-relu activations and pre-relu gradients of a models feed-forward layer? 
 
